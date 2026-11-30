@@ -1,0 +1,3086 @@
+{
+  "meta": {
+    "source": "https://github.com/HeartofPhos/exile-leveling/tree/d6951db0ca9463e42074e1e05e9ffde3d42d1604/common/data/routes",
+    "preset": "league start, kill all bandits, Library"
+  },
+  "acts": [
+    "Act 1",
+    "Act 2",
+    "Act 3",
+    "Act 4",
+    "Act 5",
+    "Act 6",
+    "Act 7",
+    "Act 8",
+    "Act 9",
+    "Act 10"
+  ],
+  "steps": [
+    {
+      "id": "act-1-2",
+      "actNumber": 1,
+      "zone": "The Twilight Strand",
+      "goal": "Find and kill Hillock"
+    },
+    {
+      "id": "act-1-3",
+      "actNumber": 1,
+      "zone": "The Twilight Strand",
+      "goal": "Enter Lioneye's Watch"
+    },
+    {
+      "id": "act-1-4",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in Enemy at the Gate"
+    },
+    {
+      "id": "act-1-5",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Enter The Coast"
+    },
+    {
+      "id": "act-1-7",
+      "actNumber": 1,
+      "zone": "The Coast",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-1-9",
+      "actNumber": 1,
+      "zone": "The Coast",
+      "goal": "Enter The Mud Flats"
+    },
+    {
+      "id": "act-1-10",
+      "actNumber": 1,
+      "zone": "The Mud Flats",
+      "goal": "Find 3xGlyph",
+      "hint": "Little streams connect the 3 Rhoa nests · Usually form a triangle, but will rarely form a line"
+    },
+    {
+      "id": "act-1-13",
+      "actNumber": 1,
+      "zone": "The Mud Flats",
+      "goal": "Enter The Submerged Passage"
+    },
+    {
+      "id": "act-1-15",
+      "actNumber": 1,
+      "zone": "The Submerged Passage",
+      "goal": "Waypoint to The Coast"
+    },
+    {
+      "id": "act-1-16",
+      "actNumber": 1,
+      "zone": "The Coast",
+      "goal": "Enter The Tidal Island"
+    },
+    {
+      "id": "act-1-17",
+      "actNumber": 1,
+      "zone": "The Tidal Island",
+      "goal": "Find and kill Hailrake, take Medicine Chest",
+      "hint": "Go west · If you find a ledge, turn around and go east · Recommended Level: 4"
+    },
+    {
+      "id": "act-1-21",
+      "actNumber": 1,
+      "zone": "The Tidal Island",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-1-22",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in Breaking Some Eggs"
+    },
+    {
+      "id": "act-1-23",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in Mercy Mission"
+    },
+    {
+      "id": "act-1-29",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Waypoint to The Submerged Passage"
+    },
+    {
+      "id": "act-1-30",
+      "actNumber": 1,
+      "zone": "The Submerged Passage",
+      "goal": "Enter The Flooded Depths",
+      "hint": "Go right of the bridge"
+    },
+    {
+      "id": "act-1-32",
+      "actNumber": 1,
+      "zone": "The Flooded Depths",
+      "goal": "Find and kill The Dweller of the Deep",
+      "hint": "Search opposite the entrance · Look for the large empty room"
+    },
+    {
+      "id": "act-1-35",
+      "actNumber": 1,
+      "zone": "The Flooded Depths",
+      "goal": "Take the Boat Enter The Submerged Passage"
+    },
+    {
+      "id": "act-1-36",
+      "actNumber": 1,
+      "zone": "The Submerged Passage",
+      "goal": "Enter The Ledge"
+    },
+    {
+      "id": "act-1-37",
+      "actNumber": 1,
+      "zone": "The Ledge",
+      "goal": "Enter The Climb"
+    },
+    {
+      "id": "act-1-38",
+      "actNumber": 1,
+      "zone": "The Climb",
+      "goal": "Enter The Lower Prison"
+    },
+    {
+      "id": "act-1-39",
+      "actNumber": 1,
+      "zone": "The Lower Prison",
+      "goal": "Waypoint to Lioneye's Watch"
+    },
+    {
+      "id": "act-1-40",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in The Dweller of the Deep",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-1-41",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in The Caged Brute"
+    },
+    {
+      "id": "act-1-42",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Waypoint to The Lower Prison"
+    },
+    {
+      "id": "act-1-44",
+      "actNumber": 1,
+      "zone": "The Lower Prison",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта",
+      "hint": "Usually north-east"
+    },
+    {
+      "id": "act-1-47",
+      "actNumber": 1,
+      "zone": "The Lower Prison",
+      "goal": "Enter The Upper Prison"
+    },
+    {
+      "id": "act-1-49",
+      "actNumber": 1,
+      "zone": "The Upper Prison",
+      "goal": "Find Chemist's Strongbox",
+      "hint": "Look for map icon, access with nearby switch · High chance for Quicksilver Flask · Vendor Quicksilver Flask + Orb of Augmentation + Normal Boots · Vendor Quicksilver Flask + Orb of Augmentation + Movement Speed Boots"
+    },
+    {
+      "id": "act-1-55",
+      "actNumber": 1,
+      "zone": "The Upper Prison",
+      "goal": "The Warden's Quarters, kill Brutus, Lord Incarcerator",
+      "hint": "Recommended Level: 8"
+    },
+    {
+      "id": "act-1-57",
+      "actNumber": 1,
+      "zone": "The Upper Prison",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-1-58",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in The Caged Brute"
+    },
+    {
+      "id": "act-1-59",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Waypoint to Prisoner's Gate"
+    },
+    {
+      "id": "act-1-60",
+      "actNumber": 1,
+      "zone": "Prisoner's Gate",
+      "goal": "Enter The Ship Graveyard",
+      "hint": "Go down the ledge next to the road"
+    },
+    {
+      "id": "act-1-62",
+      "actNumber": 1,
+      "zone": "The Ship Graveyard",
+      "goal": "Kill Captain Fairgraves, take Allflame"
+    },
+    {
+      "id": "act-1-63",
+      "actNumber": 1,
+      "zone": "The Ship Graveyard",
+      "goal": "Enter The Cavern of Wrath"
+    },
+    {
+      "id": "act-1-64",
+      "actNumber": 1,
+      "zone": "The Cavern of Wrath",
+      "goal": "Waypoint to Lioneye's Watch"
+    },
+    {
+      "id": "act-1-65",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in The Marooned Mariner",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-1-66",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in The Siren's Cadence"
+    },
+    {
+      "id": "act-1-67",
+      "actNumber": 1,
+      "zone": "Lioneye's Watch",
+      "goal": "Waypoint to The Cavern of Wrath"
+    },
+    {
+      "id": "act-1-68",
+      "actNumber": 1,
+      "zone": "The Cavern of Wrath",
+      "goal": "Enter The Cavern of Anger",
+      "hint": "Follow the water"
+    },
+    {
+      "id": "act-1-70",
+      "actNumber": 1,
+      "zone": "The Cavern of Anger",
+      "goal": "Merveil's Lair, kill Merveil, the Siren",
+      "hint": "Follow the water · Recommended Level: 12"
+    },
+    {
+      "id": "act-2-2",
+      "actNumber": 2,
+      "zone": "The Southern Forest",
+      "goal": "Enter The Southern Forest"
+    },
+    {
+      "id": "act-2-3",
+      "actNumber": 2,
+      "zone": "The Southern Forest",
+      "goal": "Enter The Forest Encampment"
+    },
+    {
+      "id": "act-2-4",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Enter The Old Fields",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-2-7",
+      "actNumber": 2,
+      "zone": "The Old Fields",
+      "goal": "Find The Den, place Town Portal"
+    },
+    {
+      "id": "act-2-9",
+      "actNumber": 2,
+      "zone": "The Old Fields",
+      "goal": "Enter The Crossroads",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-2-12",
+      "actNumber": 2,
+      "zone": "The Crossroads",
+      "goal": "Waypoint to The Forest Encampment",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-2-14",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Take Town Portal"
+    },
+    {
+      "id": "act-2-15",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Enter The Den"
+    },
+    {
+      "id": "act-2-16",
+      "actNumber": 2,
+      "zone": "The Den",
+      "goal": "Find and kill The Great White Beast"
+    },
+    {
+      "id": "act-2-17",
+      "actNumber": 2,
+      "zone": "The Den",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-2-18",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Hand in The Great White Beast"
+    },
+    {
+      "id": "act-2-19",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Waypoint to The Crossroads"
+    },
+    {
+      "id": "act-2-24",
+      "actNumber": 2,
+      "zone": "The Crossroads",
+      "goal": "Enter The Chamber of Sins Level 1",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-2-26",
+      "actNumber": 2,
+      "zone": "The Chamber of Sins Level 1",
+      "goal": "Enter The Chamber of Sins Level 2",
+      "hint": "Go in same direction as waypoint"
+    },
+    {
+      "id": "act-2-29",
+      "actNumber": 2,
+      "zone": "The Chamber of Sins Level 2",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта"
+    },
+    {
+      "id": "act-2-31",
+      "actNumber": 2,
+      "zone": "The Chamber of Sins Level 2",
+      "goal": "Kill Fidelitas, the Mourning, take Baleful Gem",
+      "hint": "Look for the long hallway · Recommended Level: 14-15"
+    },
+    {
+      "id": "act-2-34",
+      "actNumber": 2,
+      "zone": "The Chamber of Sins Level 2",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-2-35",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Hand in Intruders in Black"
+    },
+    {
+      "id": "act-2-36",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Waypoint to The Crossroads"
+    },
+    {
+      "id": "act-2-37",
+      "actNumber": 2,
+      "zone": "The Crossroads",
+      "goal": "Enter The Fellshrine Ruins",
+      "hint": "Go south-east"
+    },
+    {
+      "id": "act-2-39",
+      "actNumber": 2,
+      "zone": "The Fellshrine Ruins",
+      "goal": "Enter The Crypt Level 1",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-2-42",
+      "actNumber": 2,
+      "zone": "The Crypt Level 1",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта"
+    },
+    {
+      "id": "act-2-44",
+      "actNumber": 2,
+      "zone": "The Crypt Level 1",
+      "goal": "Enter The Crypt Level 2"
+    },
+    {
+      "id": "act-2-45",
+      "actNumber": 2,
+      "zone": "The Crypt Level 2",
+      "goal": "Find Altar, take Golden Hand"
+    },
+    {
+      "id": "act-2-46",
+      "actNumber": 2,
+      "zone": "The Crypt Level 2",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-2-47",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Hand in Through Sacred Ground"
+    },
+    {
+      "id": "act-2-48",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Enter The Riverways",
+      "hint": "Go south-west"
+    },
+    {
+      "id": "act-2-50",
+      "actNumber": 2,
+      "zone": "The Riverways",
+      "goal": "Get the waypoint",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-2-52",
+      "actNumber": 2,
+      "zone": "The Riverways",
+      "goal": "Enter The Western Forest",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-2-54",
+      "actNumber": 2,
+      "zone": "The Western Forest",
+      "goal": "Get the waypoint",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-2-56",
+      "actNumber": 2,
+      "zone": "The Western Forest",
+      "goal": "Enter The Weaver's Chambers",
+      "hint": "Search the side of road opposite waypoint"
+    },
+    {
+      "id": "act-2-58",
+      "actNumber": 2,
+      "zone": "The Weaver's Chambers",
+      "goal": "The Weaver's Nest, kill The Weaver, take Maligaro's Spike",
+      "hint": "Try go west, if it's blocked go north-east · Recommended Level: 16"
+    },
+    {
+      "id": "act-2-61",
+      "actNumber": 2,
+      "zone": "The Weaver's Chambers",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-2-62",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Hand in Sharp and Cruel"
+    },
+    {
+      "id": "act-2-64",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Waypoint to The Crossroads"
+    },
+    {
+      "id": "act-2-65",
+      "actNumber": 2,
+      "zone": "The Crossroads",
+      "goal": "Enter The Broken Bridge",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-2-67",
+      "actNumber": 2,
+      "zone": "The Broken Bridge",
+      "goal": "Kill Kraityn, Scarbearer, take Kraityn's Amulet",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-2-69",
+      "actNumber": 2,
+      "zone": "The Broken Bridge",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-2-70",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Waypoint to The Riverways"
+    },
+    {
+      "id": "act-2-71",
+      "actNumber": 2,
+      "zone": "The Riverways",
+      "goal": "Enter The Wetlands",
+      "hint": "Look for 2 pillars near waypoint, follow the trail"
+    },
+    {
+      "id": "act-2-73",
+      "actNumber": 2,
+      "zone": "The Wetlands",
+      "goal": "Find and kill Oak, Skullbreaker, take Oak's Amulet"
+    },
+    {
+      "id": "act-2-74",
+      "actNumber": 2,
+      "zone": "The Wetlands",
+      "goal": "Waypoint to The Western Forest",
+      "hint": "Search opposite direction of the encampment entrance"
+    },
+    {
+      "id": "act-2-76",
+      "actNumber": 2,
+      "zone": "The Western Forest",
+      "goal": "Kill Alira Darktongue, take Alira's Amulet",
+      "hint": "Go south look for the torch touching the road · Follow the trail in the direction of the torch"
+    },
+    {
+      "id": "act-2-79",
+      "actNumber": 2,
+      "zone": "The Western Forest",
+      "goal": "Kill Captain Arteri",
+      "hint": "Follow the road south-west"
+    },
+    {
+      "id": "act-2-81",
+      "actNumber": 2,
+      "zone": "The Western Forest",
+      "goal": "Take Thaumetic Emblem, activate Thaumetic Seal"
+    },
+    {
+      "id": "act-2-82",
+      "actNumber": 2,
+      "zone": "The Western Forest",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-2-83",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Hand in Deal with the Bandits, take The Apex",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-2-84",
+      "actNumber": 2,
+      "zone": "The Forest Encampment",
+      "goal": "Waypoint to Lioneye's Watch"
+    },
+    {
+      "id": "act-2-85",
+      "actNumber": 2,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in The Way Forward",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-2-86",
+      "actNumber": 2,
+      "zone": "Lioneye's Watch",
+      "goal": "Waypoint to The Wetlands"
+    },
+    {
+      "id": "act-2-87",
+      "actNumber": 2,
+      "zone": "The Wetlands",
+      "goal": "Poison the Tree Roots Enter The Vaal Ruins"
+    },
+    {
+      "id": "act-2-163",
+      "actNumber": 2,
+      "zone": "The Vaal Ruins",
+      "goal": "Enter The Northern Forest",
+      "hint": "S shape or L shape leads to exit"
+    },
+    {
+      "id": "act-2-165",
+      "actNumber": 2,
+      "zone": "The Northern Forest",
+      "goal": "Enter The Caverns"
+    },
+    {
+      "id": "act-2-166",
+      "actNumber": 2,
+      "zone": "The Caverns",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-2-167",
+      "actNumber": 2,
+      "zone": "The Caverns",
+      "goal": "Enter The Ancient Pyramid"
+    },
+    {
+      "id": "act-2-168",
+      "actNumber": 2,
+      "zone": "The Ancient Pyramid",
+      "goal": "Pyramid Apex, kill Vaal Oversoul",
+      "hint": "First floor exit will be in one of the 3 corners · Remaining floors will have the exit diagonally across from the entrance · Recommended Level: 20-22"
+    },
+    {
+      "id": "act-2-172",
+      "actNumber": 2,
+      "zone": "The Ancient Pyramid",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-3-2",
+      "actNumber": 3,
+      "zone": "The City of Sarn",
+      "goal": "Enter The City of Sarn"
+    },
+    {
+      "id": "act-3-3",
+      "actNumber": 3,
+      "zone": "The City of Sarn",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-3-4",
+      "actNumber": 3,
+      "zone": "The City of Sarn",
+      "goal": "Help and talk to Clarissa"
+    },
+    {
+      "id": "act-3-5",
+      "actNumber": 3,
+      "zone": "The City of Sarn",
+      "goal": "Enter The Sarn Encampment"
+    },
+    {
+      "id": "act-3-6",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Enter The Slums",
+      "hint": "Go north"
+    },
+    {
+      "id": "act-3-8",
+      "actNumber": 3,
+      "zone": "The Slums",
+      "goal": "Enter The Crematorium",
+      "hint": "Follow Stairs"
+    },
+    {
+      "id": "act-3-11",
+      "actNumber": 3,
+      "zone": "The Crematorium",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта"
+    },
+    {
+      "id": "act-3-13",
+      "actNumber": 3,
+      "zone": "The Crematorium",
+      "goal": "Find and kill Piety, take Tolman's Bracelet"
+    },
+    {
+      "id": "act-3-14",
+      "actNumber": 3,
+      "zone": "The Crematorium",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-3-15",
+      "actNumber": 3,
+      "zone": "The Crematorium",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-3-16",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Talk to Clarissa, take Sewer Keys"
+    },
+    {
+      "id": "act-3-17",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Hand in Lost in Love"
+    },
+    {
+      "id": "act-3-18",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Enter The Slums",
+      "hint": "Go north"
+    },
+    {
+      "id": "act-3-20",
+      "actNumber": 3,
+      "zone": "The Slums",
+      "goal": "Enter The Sewers"
+    },
+    {
+      "id": "act-3-21",
+      "actNumber": 3,
+      "zone": "The Sewers",
+      "goal": "Find 1xPlatinum Bust"
+    },
+    {
+      "id": "act-3-22",
+      "actNumber": 3,
+      "zone": "The Sewers",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-3-23",
+      "actNumber": 3,
+      "zone": "The Sewers",
+      "goal": "Find 2xPlatinum Bust"
+    },
+    {
+      "id": "act-3-24",
+      "actNumber": 3,
+      "zone": "The Sewers",
+      "goal": "Enter The Marketplace"
+    },
+    {
+      "id": "act-3-25",
+      "actNumber": 3,
+      "zone": "The Marketplace",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-3-27",
+      "actNumber": 3,
+      "zone": "The Marketplace",
+      "goal": "Enter The Catacombs",
+      "hint": "Look around nearby"
+    },
+    {
+      "id": "act-3-29",
+      "actNumber": 3,
+      "zone": "The Catacombs",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта"
+    },
+    {
+      "id": "act-3-30",
+      "actNumber": 3,
+      "zone": "The Catacombs",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-3-32",
+      "actNumber": 3,
+      "zone": "The Catacombs",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-3-33",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Hand in Victario's Secrets",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-3-34",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Waypoint to The Marketplace"
+    },
+    {
+      "id": "act-3-35",
+      "actNumber": 3,
+      "zone": "The Marketplace",
+      "goal": "Enter The Battlefront",
+      "hint": "Search north"
+    },
+    {
+      "id": "act-3-37",
+      "actNumber": 3,
+      "zone": "The Battlefront",
+      "goal": "Get the waypoint",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-3-39",
+      "actNumber": 3,
+      "zone": "The Battlefront",
+      "goal": "Find and take Ribbon Spool",
+      "hint": "Go south-west"
+    },
+    {
+      "id": "act-3-41",
+      "actNumber": 3,
+      "zone": "The Battlefront",
+      "goal": "Enter The Solaris Temple Level 1",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-3-43",
+      "actNumber": 3,
+      "zone": "The Solaris Temple Level 1",
+      "goal": "Enter The Solaris Temple Level 2"
+    },
+    {
+      "id": "act-3-44",
+      "actNumber": 3,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Eternal Laboratory, get the crafting recipe"
+    },
+    {
+      "id": "act-3-45",
+      "actNumber": 3,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Waypoint to The Battlefront"
+    },
+    {
+      "id": "act-3-46",
+      "actNumber": 3,
+      "zone": "The Battlefront",
+      "goal": "Enter The Docks",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-3-48",
+      "actNumber": 3,
+      "zone": "The Docks",
+      "goal": "Find and take Thaumetic Sulphite"
+    },
+    {
+      "id": "act-3-49",
+      "actNumber": 3,
+      "zone": "The Docks",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-3-50",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Waypoint to The Solaris Temple Level 2"
+    },
+    {
+      "id": "act-3-51",
+      "actNumber": 3,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Talk to Lady Dialla"
+    },
+    {
+      "id": "act-3-52",
+      "actNumber": 3,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Hand in The Ribbon Spool"
+    },
+    {
+      "id": "act-3-53",
+      "actNumber": 3,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Hand in Fiery Dust, take Infernal Talc"
+    },
+    {
+      "id": "act-3-54",
+      "actNumber": 3,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Waypoint to The Sewers"
+    },
+    {
+      "id": "act-3-55",
+      "actNumber": 3,
+      "zone": "The Sewers",
+      "goal": "Burn the Undying Blockage"
+    },
+    {
+      "id": "act-3-56",
+      "actNumber": 3,
+      "zone": "The Sewers",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-3-57",
+      "actNumber": 3,
+      "zone": "The Sewers",
+      "goal": "Enter The Ebony Barracks"
+    },
+    {
+      "id": "act-3-58",
+      "actNumber": 3,
+      "zone": "The Ebony Barracks",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-3-59",
+      "actNumber": 3,
+      "zone": "The Ebony Barracks",
+      "goal": "Kill General Gravicius",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-3-61",
+      "actNumber": 3,
+      "zone": "The Ebony Barracks",
+      "goal": "Enter The Lunaris Temple Level 1"
+    },
+    {
+      "id": "act-3-62",
+      "actNumber": 3,
+      "zone": "The Lunaris Temple Level 1",
+      "goal": "Enter The Lunaris Temple Level 2"
+    },
+    {
+      "id": "act-3-63",
+      "actNumber": 3,
+      "zone": "The Lunaris Temple Level 2",
+      "goal": "Find and kill Piety, take Tower Key",
+      "hint": "Follow stairs that are going up · At the fork in the road with wagons, go the route with 1 wagon, not 2"
+    },
+    {
+      "id": "act-3-66",
+      "actNumber": 3,
+      "zone": "The Lunaris Temple Level 2",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-3-67",
+      "actNumber": 3,
+      "zone": "The Lunaris Temple Level 2",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-3-68",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Hand in Piety's Pets",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-3-69",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Hand in Sever the Right Hand"
+    },
+    {
+      "id": "act-3-70",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Waypoint to The Ebony Barracks"
+    },
+    {
+      "id": "act-3-71",
+      "actNumber": 3,
+      "zone": "The Ebony Barracks",
+      "goal": "Enter The Imperial Gardens",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-3-73",
+      "actNumber": 3,
+      "zone": "The Imperial Gardens",
+      "goal": "Get the waypoint",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-3-76",
+      "actNumber": 3,
+      "zone": "The Imperial Gardens",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта",
+      "hint": "Go north"
+    },
+    {
+      "id": "act-3-78",
+      "actNumber": 3,
+      "zone": "The Imperial Gardens",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-3-79",
+      "actNumber": 3,
+      "zone": "The Imperial Gardens",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-3-80",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Waypoint to The Imperial Gardens"
+    },
+    {
+      "id": "act-3-83",
+      "actNumber": 3,
+      "zone": "The Imperial Gardens",
+      "goal": "Enter The Library",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-3-85",
+      "actNumber": 3,
+      "zone": "The Library",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-3-86",
+      "actNumber": 3,
+      "zone": "The Library",
+      "goal": "Find Loose Candle Enter The Archives",
+      "hint": "Look for a candle in a narrow corridor"
+    },
+    {
+      "id": "act-3-88",
+      "actNumber": 3,
+      "zone": "The Archives",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-3-89",
+      "actNumber": 3,
+      "zone": "The Archives",
+      "goal": "Find 4xGolden Page"
+    },
+    {
+      "id": "act-3-90",
+      "actNumber": 3,
+      "zone": "The Archives",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-3-91",
+      "actNumber": 3,
+      "zone": "The Sarn Encampment",
+      "goal": "Waypoint to The Library",
+      "hint": "Put currency needed to buy skill gems in inventory"
+    },
+    {
+      "id": "act-3-93",
+      "actNumber": 3,
+      "zone": "The Library",
+      "goal": "Hand in A Fixture of Fate"
+    },
+    {
+      "id": "act-3-94",
+      "actNumber": 3,
+      "zone": "The Library",
+      "goal": "Waypoint to The Imperial Gardens"
+    },
+    {
+      "id": "act-3-96",
+      "actNumber": 3,
+      "zone": "The Imperial Gardens",
+      "goal": "Enter The Sceptre of God"
+    },
+    {
+      "id": "act-3-97",
+      "actNumber": 3,
+      "zone": "The Sceptre of God",
+      "goal": "Enter The Upper Sceptre of God",
+      "hint": "Stairs spawn in one of the corners"
+    },
+    {
+      "id": "act-3-99",
+      "actNumber": 3,
+      "zone": "The Upper Sceptre of God",
+      "goal": "Tower Rooftop, Kill Dominus, High Templar",
+      "hint": "Look for barricades"
+    },
+    {
+      "id": "act-4-2",
+      "actNumber": 4,
+      "zone": "The Aqueduct",
+      "goal": "Enter The Aqueduct"
+    },
+    {
+      "id": "act-4-3",
+      "actNumber": 4,
+      "zone": "The Aqueduct",
+      "goal": "Enter Highgate"
+    },
+    {
+      "id": "act-4-4",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Enter The Dried Lake"
+    },
+    {
+      "id": "act-4-5",
+      "actNumber": 4,
+      "zone": "The Dried Lake",
+      "goal": "Find and kill Voll, Emperor of Purity, take Deshret's Banner"
+    },
+    {
+      "id": "act-4-6",
+      "actNumber": 4,
+      "zone": "The Dried Lake",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-4-7",
+      "actNumber": 4,
+      "zone": "The Dried Lake",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-4-8",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Break Deshret's Seal"
+    },
+    {
+      "id": "act-4-9",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Hand in Breaking the Seal"
+    },
+    {
+      "id": "act-4-10",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Enter The Mines Level 1"
+    },
+    {
+      "id": "act-4-11",
+      "actNumber": 4,
+      "zone": "The Mines Level 1",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-4-12",
+      "actNumber": 4,
+      "zone": "The Mines Level 1",
+      "goal": "Enter The Mines Level 2"
+    },
+    {
+      "id": "act-4-13",
+      "actNumber": 4,
+      "zone": "The Mines Level 2",
+      "goal": "Free Deshret"
+    },
+    {
+      "id": "act-4-14",
+      "actNumber": 4,
+      "zone": "The Mines Level 2",
+      "goal": "Enter The Crystal Veins"
+    },
+    {
+      "id": "act-4-15",
+      "actNumber": 4,
+      "zone": "The Crystal Veins",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-4-16",
+      "actNumber": 4,
+      "zone": "The Crystal Veins",
+      "goal": "Waypoint to Highgate"
+    },
+    {
+      "id": "act-4-17",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Hand in An Indomitable Spirit",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-4-18",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Waypoint to The Sarn Encampment"
+    },
+    {
+      "id": "act-4-19",
+      "actNumber": 4,
+      "zone": "The Sarn Encampment",
+      "goal": "Enter Aspirants' Plaza, get the waypoint"
+    },
+    {
+      "id": "act-4-20",
+      "actNumber": 4,
+      "zone": "Aspirants' Plaza",
+      "goal": "Complete the Normal Labyrinth"
+    },
+    {
+      "id": "act-4-21",
+      "actNumber": 4,
+      "zone": "Aspirants' Plaza",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-4-22",
+      "actNumber": 4,
+      "zone": "Aspirants' Plaza",
+      "goal": "Waypoint to The Crystal Veins"
+    },
+    {
+      "id": "act-4-23",
+      "actNumber": 4,
+      "zone": "The Crystal Veins",
+      "goal": "Enter Daresso's Dream"
+    },
+    {
+      "id": "act-4-24",
+      "actNumber": 4,
+      "zone": "Daresso's Dream",
+      "goal": "Enter The Grand Arena"
+    },
+    {
+      "id": "act-4-25",
+      "actNumber": 4,
+      "zone": "The Grand Arena",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-4-26",
+      "actNumber": 4,
+      "zone": "The Grand Arena",
+      "goal": "Waypoint to The Crystal Veins"
+    },
+    {
+      "id": "act-4-27",
+      "actNumber": 4,
+      "zone": "The Crystal Veins",
+      "goal": "Enter Kaom's Dream"
+    },
+    {
+      "id": "act-4-28",
+      "actNumber": 4,
+      "zone": "Kaom's Dream",
+      "goal": "Enter Kaom's Stronghold",
+      "hint": "Go north-east · Follow Bridges"
+    },
+    {
+      "id": "act-4-31",
+      "actNumber": 4,
+      "zone": "Kaom's Stronghold",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-4-32",
+      "actNumber": 4,
+      "zone": "Kaom's Stronghold",
+      "goal": "Caldera of the King, kill King Kaom, take The Eye of Fury"
+    },
+    {
+      "id": "act-4-33",
+      "actNumber": 4,
+      "zone": "Kaom's Stronghold",
+      "goal": "Town Portal"
+    },
+    {
+      "id": "act-4-34",
+      "actNumber": 4,
+      "zone": "Kaom's Stronghold",
+      "goal": "Waypoint to The Grand Arena"
+    },
+    {
+      "id": "act-4-35",
+      "actNumber": 4,
+      "zone": "The Grand Arena",
+      "goal": "The Ring of Blades, kill Daresso, King of Swords, take The Eye of Desire",
+      "hint": "Go south-west follow the exits keeping west"
+    },
+    {
+      "id": "act-4-37",
+      "actNumber": 4,
+      "zone": "The Grand Arena",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-4-38",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Waypoint to The Crystal Veins"
+    },
+    {
+      "id": "act-4-39",
+      "actNumber": 4,
+      "zone": "The Crystal Veins",
+      "goal": "Talk to Lady Dialla"
+    },
+    {
+      "id": "act-4-40",
+      "actNumber": 4,
+      "zone": "The Crystal Veins",
+      "goal": "Enter The Belly of the Beast Level 1"
+    },
+    {
+      "id": "act-4-41",
+      "actNumber": 4,
+      "zone": "The Belly of the Beast Level 1",
+      "goal": "Enter The Belly of the Beast Level 2"
+    },
+    {
+      "id": "act-4-42",
+      "actNumber": 4,
+      "zone": "The Belly of the Beast Level 2",
+      "goal": "The Bowels of the Beast, kill Piety, the Abomination"
+    },
+    {
+      "id": "act-4-43",
+      "actNumber": 4,
+      "zone": "The Belly of the Beast Level 2",
+      "goal": "Talk to Piety"
+    },
+    {
+      "id": "act-4-44",
+      "actNumber": 4,
+      "zone": "The Belly of the Beast Level 2",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-4-45",
+      "actNumber": 4,
+      "zone": "The Belly of the Beast Level 2",
+      "goal": "Enter The Harvest"
+    },
+    {
+      "id": "act-4-46",
+      "actNumber": 4,
+      "zone": "The Harvest",
+      "goal": "Find and kill Doedre Darktongue, take Malachai's Lungs"
+    },
+    {
+      "id": "act-4-47",
+      "actNumber": 4,
+      "zone": "The Harvest",
+      "goal": "Find and kill Maligaro, The Inquisitor, take Malachai's Heart"
+    },
+    {
+      "id": "act-4-48",
+      "actNumber": 4,
+      "zone": "The Harvest",
+      "goal": "Find and kill Shavronne of Umbra, take Malachai's Entrails"
+    },
+    {
+      "id": "act-4-49",
+      "actNumber": 4,
+      "zone": "The Harvest",
+      "goal": "Hand in Corpus Malachus"
+    },
+    {
+      "id": "act-4-50",
+      "actNumber": 4,
+      "zone": "The Harvest",
+      "goal": "The Black Core, kill Malachai, The Nightmare"
+    },
+    {
+      "id": "act-4-51",
+      "actNumber": 4,
+      "zone": "The Harvest",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-4-52",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Hand in The Eternal Nightmare"
+    },
+    {
+      "id": "act-4-53",
+      "actNumber": 4,
+      "zone": "Highgate",
+      "goal": "Enter The Ascent"
+    },
+    {
+      "id": "act-4-54",
+      "actNumber": 4,
+      "zone": "The Ascent",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-4-55",
+      "actNumber": 4,
+      "zone": "The Ascent",
+      "goal": "Activate The Resonator, use Oriath Portal"
+    },
+    {
+      "id": "act-5-2",
+      "actNumber": 5,
+      "zone": "The Slave Pens",
+      "goal": "Enter The Slave Pens"
+    },
+    {
+      "id": "act-5-3",
+      "actNumber": 5,
+      "zone": "The Slave Pens",
+      "goal": "Find and kill Overseer Krow",
+      "hint": "Go south until you find the hanged Karui · Loop around clockwise to go west"
+    },
+    {
+      "id": "act-5-6",
+      "actNumber": 5,
+      "zone": "The Slave Pens",
+      "goal": "Enter Overseer's Tower"
+    },
+    {
+      "id": "act-5-7",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Hand in Return to Oriath"
+    },
+    {
+      "id": "act-5-8",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Enter The Control Blocks"
+    },
+    {
+      "id": "act-5-9",
+      "actNumber": 5,
+      "zone": "The Control Blocks",
+      "goal": "Find and take Miasmeter",
+      "hint": "Go west as much as possible"
+    },
+    {
+      "id": "act-5-11",
+      "actNumber": 5,
+      "zone": "The Control Blocks",
+      "goal": "Find and kill Justicar Casticus, take Eyes of Zeal",
+      "hint": "Go north-east from Miasmeter"
+    },
+    {
+      "id": "act-5-13",
+      "actNumber": 5,
+      "zone": "The Control Blocks",
+      "goal": "Enter Oriath Square"
+    },
+    {
+      "id": "act-5-14",
+      "actNumber": 5,
+      "zone": "Oriath Square",
+      "goal": "Enter The Templar Courts",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-5-16",
+      "actNumber": 5,
+      "zone": "The Templar Courts",
+      "goal": "Enter The Chamber of Innocence",
+      "hint": "Loop around clockwise · Farm Level: 40-42"
+    },
+    {
+      "id": "act-5-19",
+      "actNumber": 5,
+      "zone": "The Chamber of Innocence",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-5-20",
+      "actNumber": 5,
+      "zone": "The Chamber of Innocence",
+      "goal": "Sanctum of Innocence, kill High Templar Avarius",
+      "hint": "Go north-west counter-clockwise spiral"
+    },
+    {
+      "id": "act-5-22",
+      "actNumber": 5,
+      "zone": "The Chamber of Innocence",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-5-23",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Hand in The Key to Freedom"
+    },
+    {
+      "id": "act-5-24",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Hand in In Service to Science",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-5-25",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Hand in Death to Purity"
+    },
+    {
+      "id": "act-5-26",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Waypoint to The Chamber of Innocence"
+    },
+    {
+      "id": "act-5-27",
+      "actNumber": 5,
+      "zone": "The Chamber of Innocence",
+      "goal": "Enter The Torched Courts"
+    },
+    {
+      "id": "act-5-28",
+      "actNumber": 5,
+      "zone": "The Torched Courts",
+      "goal": "Enter The Ruined Square",
+      "hint": "Loop around counter-clockwise"
+    },
+    {
+      "id": "act-5-30",
+      "actNumber": 5,
+      "zone": "The Ruined Square",
+      "goal": "Get the waypoint",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-5-32",
+      "actNumber": 5,
+      "zone": "The Ruined Square",
+      "goal": "Enter The Ossuary"
+    },
+    {
+      "id": "act-5-33",
+      "actNumber": 5,
+      "zone": "The Ossuary",
+      "goal": "Find and take Sign of Purity"
+    },
+    {
+      "id": "act-5-34",
+      "actNumber": 5,
+      "zone": "The Ossuary",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-5-35",
+      "actNumber": 5,
+      "zone": "The Ossuary",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-5-36",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Waypoint to The Ruined Square"
+    },
+    {
+      "id": "act-5-37",
+      "actNumber": 5,
+      "zone": "The Ruined Square",
+      "goal": "Enter The Reliquary",
+      "hint": "Go south-west find the plaza · Go south"
+    },
+    {
+      "id": "act-5-40",
+      "actNumber": 5,
+      "zone": "The Reliquary",
+      "goal": "Find 3xKitava's Torment, search in the corners of the map"
+    },
+    {
+      "id": "act-5-41",
+      "actNumber": 5,
+      "zone": "The Reliquary",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-5-42",
+      "actNumber": 5,
+      "zone": "The Reliquary",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-5-43",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Hand in Kitava's Torments",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-5-44",
+      "actNumber": 5,
+      "zone": "Overseer's Tower",
+      "goal": "Waypoint to The Ruined Square"
+    },
+    {
+      "id": "act-5-45",
+      "actNumber": 5,
+      "zone": "The Ruined Square",
+      "goal": "Enter The Cathedral Rooftop",
+      "hint": "Go south-west"
+    },
+    {
+      "id": "act-5-47",
+      "actNumber": 5,
+      "zone": "The Cathedral Rooftop",
+      "goal": "Cathedral Apex, kill Kitava, the Insatiable"
+    },
+    {
+      "id": "act-5-48",
+      "actNumber": 5,
+      "zone": "The Cathedral Rooftop",
+      "goal": "Talk to Lilly Roth, Sail to Wraeclast"
+    },
+    {
+      "id": "act-6-2",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Enter Lioneye's Watch"
+    },
+    {
+      "id": "act-6-3",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Enter The Twilight Strand"
+    },
+    {
+      "id": "act-6-4",
+      "actNumber": 6,
+      "zone": "The Twilight Strand",
+      "goal": "Kill Everything"
+    },
+    {
+      "id": "act-6-5",
+      "actNumber": 6,
+      "zone": "The Twilight Strand",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-6-6",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in Fallen from Grace"
+    },
+    {
+      "id": "act-6-7",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Enter The Coast"
+    },
+    {
+      "id": "act-6-8",
+      "actNumber": 6,
+      "zone": "The Coast",
+      "goal": "Enter The Mud Flats"
+    },
+    {
+      "id": "act-6-9",
+      "actNumber": 6,
+      "zone": "The Mud Flats",
+      "goal": "Find and kill The Dishonoured Queen, take Eye of Conquest",
+      "hint": "north-east corner of area, normally by a house"
+    },
+    {
+      "id": "act-6-11",
+      "actNumber": 6,
+      "zone": "The Mud Flats",
+      "goal": "Enter The Karui Fortress"
+    },
+    {
+      "id": "act-6-12",
+      "actNumber": 6,
+      "zone": "The Karui Fortress",
+      "goal": "Tukohama's Keep, kill Tukohama, Karui God of War",
+      "hint": "Go north-east · Find and kill the pack of monster on the island south-west for a Tattoo"
+    },
+    {
+      "id": "act-6-17",
+      "actNumber": 6,
+      "zone": "The Karui Fortress",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-6-18",
+      "actNumber": 6,
+      "zone": "The Karui Fortress",
+      "goal": "Enter The Ridge",
+      "hint": "Go north"
+    },
+    {
+      "id": "act-6-20",
+      "actNumber": 6,
+      "zone": "The Ridge",
+      "goal": "Enter The Lower Prison"
+    },
+    {
+      "id": "act-6-22",
+      "actNumber": 6,
+      "zone": "The Lower Prison",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта"
+    },
+    {
+      "id": "act-6-24",
+      "actNumber": 6,
+      "zone": "The Lower Prison",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-6-25",
+      "actNumber": 6,
+      "zone": "The Lower Prison",
+      "goal": "Enter Shavronne's Tower"
+    },
+    {
+      "id": "act-6-26",
+      "actNumber": 6,
+      "zone": "Shavronne's Tower",
+      "goal": "Prison Rooftop, kill Shavronne the Returned & Reassembled Brutus"
+    },
+    {
+      "id": "act-6-27",
+      "actNumber": 6,
+      "zone": "Shavronne's Tower",
+      "goal": "The Warden's Chambers"
+    },
+    {
+      "id": "act-6-28",
+      "actNumber": 6,
+      "zone": "Shavronne's Tower",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-6-29",
+      "actNumber": 6,
+      "zone": "Shavronne's Tower",
+      "goal": "Enter Prisoner's Gate"
+    },
+    {
+      "id": "act-6-30",
+      "actNumber": 6,
+      "zone": "Prisoner's Gate",
+      "goal": "Valley of the Fire Drinker, kill Abberath, the Cloven One",
+      "hint": "Go down the ledge next to the road"
+    },
+    {
+      "id": "act-6-32",
+      "actNumber": 6,
+      "zone": "Prisoner's Gate",
+      "goal": "Town Portal"
+    },
+    {
+      "id": "act-6-33",
+      "actNumber": 6,
+      "zone": "Prisoner's Gate",
+      "goal": "Hand in The Cloven One",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-6-35",
+      "actNumber": 6,
+      "zone": "Prisoner's Gate",
+      "goal": "Enter The Western Forest",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-6-37",
+      "actNumber": 6,
+      "zone": "The Western Forest",
+      "goal": "Get the crafting recipe",
+      "hint": "Look for the torch touching the road · Follow the trail in the direction of the torch"
+    },
+    {
+      "id": "act-6-40",
+      "actNumber": 6,
+      "zone": "The Western Forest",
+      "goal": "Enter The Riverways",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-6-42",
+      "actNumber": 6,
+      "zone": "The Riverways",
+      "goal": "Get the waypoint",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-6-44",
+      "actNumber": 6,
+      "zone": "The Riverways",
+      "goal": "Enter The Wetlands",
+      "hint": "Look for 2 pillars near waypoint, follow the trail"
+    },
+    {
+      "id": "act-6-46",
+      "actNumber": 6,
+      "zone": "The Wetlands",
+      "goal": "The Spawning Ground, kill Ryslatha, the Puppet Mistress",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-6-48",
+      "actNumber": 6,
+      "zone": "The Wetlands",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-6-49",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in The Father of War",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-6-50",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in Essence of Umbra"
+    },
+    {
+      "id": "act-6-51",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Hand in The Puppet Mistress",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-6-52",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Waypoint to The Riverways"
+    },
+    {
+      "id": "act-6-53",
+      "actNumber": 6,
+      "zone": "The Riverways",
+      "goal": "Enter The Southern Forest",
+      "hint": "Follow the road until it ends · Go south-east"
+    },
+    {
+      "id": "act-6-56",
+      "actNumber": 6,
+      "zone": "The Southern Forest",
+      "goal": "Enter The Cavern of Anger"
+    },
+    {
+      "id": "act-6-57",
+      "actNumber": 6,
+      "zone": "The Cavern of Anger",
+      "goal": "Take The Black Flag"
+    },
+    {
+      "id": "act-6-58",
+      "actNumber": 6,
+      "zone": "The Cavern of Anger",
+      "goal": "Enter The Beacon"
+    },
+    {
+      "id": "act-6-59",
+      "actNumber": 6,
+      "zone": "The Beacon",
+      "goal": "Get the crafting recipe",
+      "hint": "Follow the shore"
+    },
+    {
+      "id": "act-6-61",
+      "actNumber": 6,
+      "zone": "The Beacon",
+      "goal": "Complete Pillar Push"
+    },
+    {
+      "id": "act-6-62",
+      "actNumber": 6,
+      "zone": "The Beacon",
+      "goal": "Light the Beacon, throw in The Black Flag"
+    },
+    {
+      "id": "act-6-63",
+      "actNumber": 6,
+      "zone": "The Beacon",
+      "goal": "Talk to Weylam Roth, sail to Enter The Brine King's Reef"
+    },
+    {
+      "id": "act-6-64",
+      "actNumber": 6,
+      "zone": "The Brine King's Reef",
+      "goal": "The Bring King's Throne, kill Tsoagoth, The Brine King"
+    },
+    {
+      "id": "act-6-65",
+      "actNumber": 6,
+      "zone": "The Brine King's Reef",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-6-66",
+      "actNumber": 6,
+      "zone": "Lioneye's Watch",
+      "goal": "Select Pantheons"
+    },
+    {
+      "id": "act-7-3",
+      "actNumber": 7,
+      "zone": "The Bridge Encampment",
+      "goal": "Enter The Broken Bridge"
+    },
+    {
+      "id": "act-7-5",
+      "actNumber": 7,
+      "zone": "The Broken Bridge",
+      "goal": "Find and take Silver Locket",
+      "hint": "Follow the road, look for the broken waypoint"
+    },
+    {
+      "id": "act-7-8",
+      "actNumber": 7,
+      "zone": "The Broken Bridge",
+      "goal": "Enter The Crossroads",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-7-10",
+      "actNumber": 7,
+      "zone": "The Crossroads",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-7-11",
+      "actNumber": 7,
+      "zone": "The Crossroads",
+      "goal": "Enter The Fellshrine Ruins",
+      "hint": "Go south-east"
+    },
+    {
+      "id": "act-7-13",
+      "actNumber": 7,
+      "zone": "The Fellshrine Ruins",
+      "goal": "Enter The Crypt",
+      "hint": "Follow the road"
+    },
+    {
+      "id": "act-7-16",
+      "actNumber": 7,
+      "zone": "The Crypt",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта"
+    },
+    {
+      "id": "act-7-17",
+      "actNumber": 7,
+      "zone": "The Crypt",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-7-19",
+      "actNumber": 7,
+      "zone": "The Crypt",
+      "goal": "Find Sarcophagus to next floor"
+    },
+    {
+      "id": "act-7-20",
+      "actNumber": 7,
+      "zone": "The Crypt",
+      "goal": "Find and take Maligaro's Map"
+    },
+    {
+      "id": "act-7-21",
+      "actNumber": 7,
+      "zone": "The Crypt",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-7-22",
+      "actNumber": 7,
+      "zone": "The Bridge Encampment",
+      "goal": "Waypoint to The Crossroads"
+    },
+    {
+      "id": "act-7-23",
+      "actNumber": 7,
+      "zone": "The Crossroads",
+      "goal": "Enter The Chamber of Sins Level 1",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-7-25",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 1",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-7-26",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 1",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-7-27",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 1",
+      "goal": "Activate Map Device with Maligaro's Map"
+    },
+    {
+      "id": "act-7-28",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 1",
+      "goal": "Enter Maligaro's Sanctum"
+    },
+    {
+      "id": "act-7-29",
+      "actNumber": 7,
+      "zone": "Maligaro's Sanctum",
+      "goal": "Maligaro's Workshop, kill Maligaro, the Artist, take Black Venom",
+      "hint": "Follow edges of the zone and cross bridges in the corners · Typically bridges spawn in the opposite diagonal corners"
+    },
+    {
+      "id": "act-7-32",
+      "actNumber": 7,
+      "zone": "Maligaro's Sanctum",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-7-33",
+      "actNumber": 7,
+      "zone": "The Bridge Encampment",
+      "goal": "Hand in Essence of the Artist"
+    },
+    {
+      "id": "act-7-35",
+      "actNumber": 7,
+      "zone": "The Bridge Encampment",
+      "goal": "Hand in The Silver Locket"
+    },
+    {
+      "id": "act-7-37",
+      "actNumber": 7,
+      "zone": "The Bridge Encampment",
+      "goal": "Waypoint to The Chamber of Sins Level 1"
+    },
+    {
+      "id": "act-7-38",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 1",
+      "goal": "Hand in Web of Secrets, take Obsidian Key"
+    },
+    {
+      "id": "act-7-39",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 1",
+      "goal": "Enter The Chamber of Sins Level 2",
+      "hint": "Go in same direction as waypoint"
+    },
+    {
+      "id": "act-7-42",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 2",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта",
+      "hint": "Find the switch hidden behind Trial of Ascendancy Plaque to access Hidden Gem: Quality"
+    },
+    {
+      "id": "act-7-44",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 2",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-7-46",
+      "actNumber": 7,
+      "zone": "The Chamber of Sins Level 2",
+      "goal": "Open Secret Passage Enter The Den"
+    },
+    {
+      "id": "act-7-47",
+      "actNumber": 7,
+      "zone": "The Den",
+      "goal": "Enter The Ashen Fields"
+    },
+    {
+      "id": "act-7-48",
+      "actNumber": 7,
+      "zone": "The Ashen Fields",
+      "goal": "The Forest Encampment, kill Greust, Lord of the Forest",
+      "hint": "Go south-west"
+    },
+    {
+      "id": "act-7-50",
+      "actNumber": 7,
+      "zone": "The Ashen Fields",
+      "goal": "Enter The Northern Forest"
+    },
+    {
+      "id": "act-7-51",
+      "actNumber": 7,
+      "zone": "The Northern Forest",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-7-52",
+      "actNumber": 7,
+      "zone": "The Northern Forest",
+      "goal": "Enter The Causeway"
+    },
+    {
+      "id": "act-7-53",
+      "actNumber": 7,
+      "zone": "The Causeway",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-7-54",
+      "actNumber": 7,
+      "zone": "The Causeway",
+      "goal": "Find and take Kishara's Star"
+    },
+    {
+      "id": "act-7-55",
+      "actNumber": 7,
+      "zone": "The Causeway",
+      "goal": "Enter The Vaal City"
+    },
+    {
+      "id": "act-7-56",
+      "actNumber": 7,
+      "zone": "The Vaal City",
+      "goal": "Find the waypoint"
+    },
+    {
+      "id": "act-7-57",
+      "actNumber": 7,
+      "zone": "The Vaal City",
+      "goal": "Waypoint to The Northern Forest"
+    },
+    {
+      "id": "act-7-58",
+      "actNumber": 7,
+      "zone": "The Northern Forest",
+      "goal": "Enter The Dread Thicket"
+    },
+    {
+      "id": "act-7-59",
+      "actNumber": 7,
+      "zone": "The Dread Thicket",
+      "goal": "Find and take 7xFirefly"
+    },
+    {
+      "id": "act-7-60",
+      "actNumber": 7,
+      "zone": "The Dread Thicket",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-7-61",
+      "actNumber": 7,
+      "zone": "The Dread Thicket",
+      "goal": "Den of Despair, kill Gruthkul, Mother of Despair"
+    },
+    {
+      "id": "act-7-62",
+      "actNumber": 7,
+      "zone": "The Dread Thicket",
+      "goal": "Town Portal"
+    },
+    {
+      "id": "act-7-63",
+      "actNumber": 7,
+      "zone": "The Dread Thicket",
+      "goal": "Hand in The Master of a Million Faces",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-7-64",
+      "actNumber": 7,
+      "zone": "The Dread Thicket",
+      "goal": "Hand in Queen of Despair",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-7-65",
+      "actNumber": 7,
+      "zone": "The Dread Thicket",
+      "goal": "Hand in Kishara's Star",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-7-66",
+      "actNumber": 7,
+      "zone": "The Dread Thicket",
+      "goal": "Waypoint to Aspirants' Plaza"
+    },
+    {
+      "id": "act-7-67",
+      "actNumber": 7,
+      "zone": "Aspirants' Plaza",
+      "goal": "Complete the Cruel Labyrinth"
+    },
+    {
+      "id": "act-7-68",
+      "actNumber": 7,
+      "zone": "Aspirants' Plaza",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-7-69",
+      "actNumber": 7,
+      "zone": "Aspirants' Plaza",
+      "goal": "Waypoint to The Vaal City"
+    },
+    {
+      "id": "act-7-70",
+      "actNumber": 7,
+      "zone": "The Vaal City",
+      "goal": "Hand in Lighting the Way"
+    },
+    {
+      "id": "act-7-71",
+      "actNumber": 7,
+      "zone": "The Vaal City",
+      "goal": "Enter The Temple of Decay Level 1",
+      "hint": "In the room with a central pit, look south-west or north-east for a side area containing a Corrupted Unique"
+    },
+    {
+      "id": "act-7-73",
+      "actNumber": 7,
+      "zone": "The Temple of Decay Level 1",
+      "goal": "Enter The Temple of Decay Level 2"
+    },
+    {
+      "id": "act-7-74",
+      "actNumber": 7,
+      "zone": "The Temple of Decay Level 2",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-7-75",
+      "actNumber": 7,
+      "zone": "The Temple of Decay Level 2",
+      "goal": "Arakaali's Web, kill Arakaali, Spinner of Shadows"
+    },
+    {
+      "id": "act-8-2",
+      "actNumber": 8,
+      "zone": "The Sarn Ramparts",
+      "goal": "Enter The Sarn Ramparts"
+    },
+    {
+      "id": "act-8-3",
+      "actNumber": 8,
+      "zone": "The Sarn Ramparts",
+      "goal": "Enter The Sarn Encampment"
+    },
+    {
+      "id": "act-8-4",
+      "actNumber": 8,
+      "zone": "The Sarn Encampment",
+      "goal": "Enter The Toxic Conduits",
+      "hint": "Go west"
+    },
+    {
+      "id": "act-8-6",
+      "actNumber": 8,
+      "zone": "The Toxic Conduits",
+      "goal": "Enter Doedre's Cesspool",
+      "hint": "Black splashes of paint on ground points to the right direction to go"
+    },
+    {
+      "id": "act-8-8",
+      "actNumber": 8,
+      "zone": "Doedre's Cesspool",
+      "goal": "The Cauldron, kill Doedre the Vile"
+    },
+    {
+      "id": "act-8-9",
+      "actNumber": 8,
+      "zone": "Doedre's Cesspool",
+      "goal": "Sewer Outlet"
+    },
+    {
+      "id": "act-8-10",
+      "actNumber": 8,
+      "zone": "Doedre's Cesspool",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-8-11",
+      "actNumber": 8,
+      "zone": "Doedre's Cesspool",
+      "goal": "Enter The Quay",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-8-13",
+      "actNumber": 8,
+      "zone": "The Quay",
+      "goal": "Find and take Ankh of Eternity",
+      "hint": "Follow west wall"
+    },
+    {
+      "id": "act-8-15",
+      "actNumber": 8,
+      "zone": "The Quay",
+      "goal": "Resurrection Site",
+      "hint": "Go south-east"
+    },
+    {
+      "id": "act-8-17",
+      "actNumber": 8,
+      "zone": "The Quay",
+      "goal": "Talk to Clarissa, kill Tolman"
+    },
+    {
+      "id": "act-8-18",
+      "actNumber": 8,
+      "zone": "The Quay",
+      "goal": "Enter The Grain Gate"
+    },
+    {
+      "id": "act-8-19",
+      "actNumber": 8,
+      "zone": "The Grain Gate",
+      "goal": "Find and kill Gemling Legionnaires",
+      "hint": "Follow the dead guards by doorways · Look for a book icon"
+    },
+    {
+      "id": "act-8-22",
+      "actNumber": 8,
+      "zone": "The Grain Gate",
+      "goal": "Enter The Imperial Fields",
+      "hint": "Follow the dead guards by doorways"
+    },
+    {
+      "id": "act-8-24",
+      "actNumber": 8,
+      "zone": "The Imperial Fields",
+      "goal": "Enter The Solaris Temple Level 1",
+      "hint": "Follow the road until waypoint · Go north-west"
+    },
+    {
+      "id": "act-8-27",
+      "actNumber": 8,
+      "zone": "The Solaris Temple Level 1",
+      "goal": "Get the waypoint"
+    },
+    {
+      "id": "act-8-28",
+      "actNumber": 8,
+      "zone": "The Solaris Temple Level 1",
+      "goal": "Enter The Solaris Temple Level 2"
+    },
+    {
+      "id": "act-8-29",
+      "actNumber": 8,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Find and kill Dawn, Harbinger of Solaris, take Sun Orb"
+    },
+    {
+      "id": "act-8-30",
+      "actNumber": 8,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-8-31",
+      "actNumber": 8,
+      "zone": "The Solaris Temple Level 2",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-8-32",
+      "actNumber": 8,
+      "zone": "The Sarn Encampment",
+      "goal": "Hand in Essence of the Hag"
+    },
+    {
+      "id": "act-8-33",
+      "actNumber": 8,
+      "zone": "The Sarn Encampment",
+      "goal": "Hand in The Gemling Legion",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-8-34",
+      "actNumber": 8,
+      "zone": "The Sarn Encampment",
+      "goal": "Hand in Love is Dead",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-8-35",
+      "actNumber": 8,
+      "zone": "The Sarn Encampment",
+      "goal": "Waypoint to The Solaris Temple Level 1"
+    },
+    {
+      "id": "act-8-36",
+      "actNumber": 8,
+      "zone": "The Solaris Temple Level 1",
+      "goal": "Enter The Solaris Concourse"
+    },
+    {
+      "id": "act-8-37",
+      "actNumber": 8,
+      "zone": "The Solaris Concourse",
+      "goal": "Enter The Harbour Bridge",
+      "hint": "Go south-west"
+    },
+    {
+      "id": "act-8-39",
+      "actNumber": 8,
+      "zone": "The Harbour Bridge",
+      "goal": "Enter The Lunaris Concourse"
+    },
+    {
+      "id": "act-8-40",
+      "actNumber": 8,
+      "zone": "The Lunaris Concourse",
+      "goal": "Get the waypoint",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-8-42",
+      "actNumber": 8,
+      "zone": "The Lunaris Concourse",
+      "goal": "Enter The Lunaris Temple Level 1"
+    },
+    {
+      "id": "act-8-43",
+      "actNumber": 8,
+      "zone": "The Lunaris Temple Level 1",
+      "goal": "Enter The Lunaris Temple Level 2"
+    },
+    {
+      "id": "act-8-44",
+      "actNumber": 8,
+      "zone": "The Lunaris Temple Level 2",
+      "goal": "Find and kill Dusk, Harbinger of Lunaris, take Moon Orb"
+    },
+    {
+      "id": "act-8-45",
+      "actNumber": 8,
+      "zone": "The Lunaris Temple Level 2",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-8-46",
+      "actNumber": 8,
+      "zone": "The Lunaris Temple Level 2",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-8-47",
+      "actNumber": 8,
+      "zone": "The Sarn Encampment",
+      "goal": "Waypoint to The Lunaris Concourse"
+    },
+    {
+      "id": "act-8-48",
+      "actNumber": 8,
+      "zone": "The Lunaris Concourse",
+      "goal": "Enter The Harbour Bridge",
+      "hint": "Go south-east"
+    },
+    {
+      "id": "act-8-50",
+      "actNumber": 8,
+      "zone": "The Harbour Bridge",
+      "goal": "The Sky Shrine, activate Statue of the Sisters"
+    },
+    {
+      "id": "act-8-51",
+      "actNumber": 8,
+      "zone": "The Harbour Bridge",
+      "goal": "Kill Lunaris, Eternal Moon & Solaris, Eternal Sun"
+    },
+    {
+      "id": "act-8-52",
+      "actNumber": 8,
+      "zone": "The Harbour Bridge",
+      "goal": "Enter The Blood Aqueduct",
+      "hint": "Farm Level: 58-62"
+    },
+    {
+      "id": "act-8-54",
+      "actNumber": 8,
+      "zone": "The Blood Aqueduct",
+      "goal": "Enter Highgate"
+    },
+    {
+      "id": "act-8-55",
+      "actNumber": 8,
+      "zone": "Highgate",
+      "goal": "Waypoint to The Lunaris Concourse"
+    },
+    {
+      "id": "act-8-56",
+      "actNumber": 8,
+      "zone": "The Lunaris Concourse",
+      "goal": "Enter The Bath House",
+      "hint": "Go south"
+    },
+    {
+      "id": "act-8-59",
+      "actNumber": 8,
+      "zone": "The Bath House",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта",
+      "hint": "Search west side"
+    },
+    {
+      "id": "act-8-61",
+      "actNumber": 8,
+      "zone": "The Bath House",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-8-63",
+      "actNumber": 8,
+      "zone": "The Bath House",
+      "goal": "Enter The High Gardens",
+      "hint": "Search west side"
+    },
+    {
+      "id": "act-8-65",
+      "actNumber": 8,
+      "zone": "The High Gardens",
+      "goal": "The Pools of Terror, kill Yugul, Reflection of Terror"
+    },
+    {
+      "id": "act-8-66",
+      "actNumber": 8,
+      "zone": "The High Gardens",
+      "goal": "Town Portal"
+    },
+    {
+      "id": "act-8-67",
+      "actNumber": 8,
+      "zone": "The High Gardens",
+      "goal": "Hand in Reflection of Terror",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-9-3",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Enter The Descent"
+    },
+    {
+      "id": "act-9-4",
+      "actNumber": 9,
+      "zone": "The Descent",
+      "goal": "Enter The Vastiri Desert"
+    },
+    {
+      "id": "act-9-5",
+      "actNumber": 9,
+      "zone": "The Vastiri Desert",
+      "goal": "Get the waypoint",
+      "hint": "Go east"
+    },
+    {
+      "id": "act-9-7",
+      "actNumber": 9,
+      "zone": "The Vastiri Desert",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-9-8",
+      "actNumber": 9,
+      "zone": "The Vastiri Desert",
+      "goal": "Find and take The Storm Blade"
+    },
+    {
+      "id": "act-9-9",
+      "actNumber": 9,
+      "zone": "The Vastiri Desert",
+      "goal": "Enter The Foothills",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-9-11",
+      "actNumber": 9,
+      "zone": "The Foothills",
+      "goal": "Get the waypoint",
+      "hint": "Go north-east until you find the cliff · Go north-west"
+    },
+    {
+      "id": "act-9-14",
+      "actNumber": 9,
+      "zone": "The Foothills",
+      "goal": "Enter The Boiling Lake"
+    },
+    {
+      "id": "act-9-15",
+      "actNumber": 9,
+      "zone": "The Boiling Lake",
+      "goal": "Find and Kill The Basilisk, take Basilisk Acid",
+      "hint": "Go north-east look for petrified soldiers"
+    },
+    {
+      "id": "act-9-17",
+      "actNumber": 9,
+      "zone": "The Boiling Lake",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-9-18",
+      "actNumber": 9,
+      "zone": "The Boiling Lake",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-9-19",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Talk to Sin"
+    },
+    {
+      "id": "act-9-20",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Hand in The Storm Blade"
+    },
+    {
+      "id": "act-9-21",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Hand in Queen of the Sands, take Bottled Storm",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-9-22",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Waypoint to The Vastiri Desert"
+    },
+    {
+      "id": "act-9-23",
+      "actNumber": 9,
+      "zone": "The Vastiri Desert",
+      "goal": "Enter The Oasis",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-9-25",
+      "actNumber": 9,
+      "zone": "The Oasis",
+      "goal": "The Sand Pit, kill Shakari, Queen of the Sands"
+    },
+    {
+      "id": "act-9-26",
+      "actNumber": 9,
+      "zone": "The Oasis",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-9-27",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Hand in Queen of the Sands",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-9-28",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Waypoint to The Foothills"
+    },
+    {
+      "id": "act-9-29",
+      "actNumber": 9,
+      "zone": "The Foothills",
+      "goal": "Enter The Tunnel",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-9-32",
+      "actNumber": 9,
+      "zone": "The Tunnel",
+      "goal": "Before waypoint, complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта",
+      "hint": "Look for the hidden switch halfway to Trial of Ascendancy Plaque in the corner opposite the entrance to access Hidden Gem: Transfigured"
+    },
+    {
+      "id": "act-9-34",
+      "actNumber": 9,
+      "zone": "The Tunnel",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-9-36",
+      "actNumber": 9,
+      "zone": "The Tunnel",
+      "goal": "Enter The Quarry"
+    },
+    {
+      "id": "act-9-37",
+      "actNumber": 9,
+      "zone": "The Quarry",
+      "goal": "Get the waypoint",
+      "hint": "Go north-west"
+    },
+    {
+      "id": "act-9-39",
+      "actNumber": 9,
+      "zone": "The Quarry",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-9-40",
+      "actNumber": 9,
+      "zone": "The Quarry",
+      "goal": "Shrine of the Winds, kill Garukhan, Queen of the Winds, take Sekhema Feather",
+      "hint": "north-east or south-west"
+    },
+    {
+      "id": "act-9-42",
+      "actNumber": 9,
+      "zone": "The Quarry",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-9-43",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Hand in The Ruler of Highgate",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-9-44",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Waypoint to The Quarry"
+    },
+    {
+      "id": "act-9-45",
+      "actNumber": 9,
+      "zone": "The Quarry",
+      "goal": "Enter The Refinery",
+      "hint": "north-west or north-east"
+    },
+    {
+      "id": "act-9-47",
+      "actNumber": 9,
+      "zone": "The Refinery",
+      "goal": "Get the crafting recipe",
+      "hint": "Look for a sewer grate leading to Refinery Tunnels, it is attached to the cart tracks"
+    },
+    {
+      "id": "act-9-49",
+      "actNumber": 9,
+      "zone": "The Refinery",
+      "goal": "Find and kill General Adus, take Trarthan Powder",
+      "hint": "Go north-east follow cart tracks"
+    },
+    {
+      "id": "act-9-51",
+      "actNumber": 9,
+      "zone": "The Refinery",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-9-52",
+      "actNumber": 9,
+      "zone": "Highgate",
+      "goal": "Waypoint to The Quarry"
+    },
+    {
+      "id": "act-9-53",
+      "actNumber": 9,
+      "zone": "The Quarry",
+      "goal": "Talk to Sin"
+    },
+    {
+      "id": "act-9-54",
+      "actNumber": 9,
+      "zone": "The Quarry",
+      "goal": "Enter The Belly of the Beast"
+    },
+    {
+      "id": "act-9-55",
+      "actNumber": 9,
+      "zone": "The Belly of the Beast",
+      "goal": "Enter The Rotting Core"
+    },
+    {
+      "id": "act-9-56",
+      "actNumber": 9,
+      "zone": "The Rotting Core",
+      "goal": "The Black Core"
+    },
+    {
+      "id": "act-9-57",
+      "actNumber": 9,
+      "zone": "The Rotting Core",
+      "goal": "Talk to Sin"
+    },
+    {
+      "id": "act-9-58",
+      "actNumber": 9,
+      "zone": "The Rotting Core",
+      "goal": "Doedre's Despair, kill Doedre, Darksoul"
+    },
+    {
+      "id": "act-9-59",
+      "actNumber": 9,
+      "zone": "The Rotting Core",
+      "goal": "Maligaro's Misery, kill Maligaro, The Broken"
+    },
+    {
+      "id": "act-9-60",
+      "actNumber": 9,
+      "zone": "The Rotting Core",
+      "goal": "Shavronne's Sorrow, kill Shavronne, Unbound"
+    },
+    {
+      "id": "act-9-61",
+      "actNumber": 9,
+      "zone": "The Rotting Core",
+      "goal": "Talk to Sin The Black Heart, kill The Depraved Trinity"
+    },
+    {
+      "id": "act-9-62",
+      "actNumber": 9,
+      "zone": "The Rotting Core",
+      "goal": "Town Portal"
+    },
+    {
+      "id": "act-10-3",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Enter The Cathedral Rooftop"
+    },
+    {
+      "id": "act-10-4",
+      "actNumber": 10,
+      "zone": "The Cathedral Rooftop",
+      "goal": "Cathedral Apex, kill Plaguewing",
+      "hint": "Go north"
+    },
+    {
+      "id": "act-10-6",
+      "actNumber": 10,
+      "zone": "The Cathedral Rooftop",
+      "goal": "Enter The Ravaged Square"
+    },
+    {
+      "id": "act-10-7",
+      "actNumber": 10,
+      "zone": "The Ravaged Square",
+      "goal": "Place Town Portal in the plaza"
+    },
+    {
+      "id": "act-10-8",
+      "actNumber": 10,
+      "zone": "The Ravaged Square",
+      "goal": "Enter The Control Blocks",
+      "hint": "Go south"
+    },
+    {
+      "id": "act-10-10",
+      "actNumber": 10,
+      "zone": "The Control Blocks",
+      "goal": "Waypoint to Oriath Docks"
+    },
+    {
+      "id": "act-10-11",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Hand in Safe Passage"
+    },
+    {
+      "id": "act-10-12",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Take Town Portal"
+    },
+    {
+      "id": "act-10-13",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Get the waypoint",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-10-16",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Enter The Ossuary"
+    },
+    {
+      "id": "act-10-17",
+      "actNumber": 10,
+      "zone": "The Ossuary",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-10-18",
+      "actNumber": 10,
+      "zone": "The Ossuary",
+      "goal": "Complete the Trial of Ascendancy",
+      "reward": "Испытание Лабиринта",
+      "hint": "Interact with the switch just before the zig-zagging walls, go to the opposite side to access Hidden Gem: Facetor's Lens"
+    },
+    {
+      "id": "act-10-20",
+      "actNumber": 10,
+      "zone": "The Ossuary",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-10-22",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Waypoint to The Control Blocks"
+    },
+    {
+      "id": "act-10-23",
+      "actNumber": 10,
+      "zone": "The Control Blocks",
+      "goal": "Find and kill Vilenta"
+    },
+    {
+      "id": "act-10-24",
+      "actNumber": 10,
+      "zone": "The Control Blocks",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-10-25",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Hand in Vilenta's Vengeance",
+      "reward": "Очки пассивных умений"
+    },
+    {
+      "id": "act-10-26",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Waypoint to Aspirants' Plaza"
+    },
+    {
+      "id": "act-10-27",
+      "actNumber": 10,
+      "zone": "Aspirants' Plaza",
+      "goal": "Complete the Merciless Labyrinth"
+    },
+    {
+      "id": "act-10-28",
+      "actNumber": 10,
+      "zone": "Aspirants' Plaza",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-10-29",
+      "actNumber": 10,
+      "zone": "Aspirants' Plaza",
+      "goal": "Waypoint to The Ravaged Square"
+    },
+    {
+      "id": "act-10-30",
+      "actNumber": 10,
+      "zone": "The Ravaged Square",
+      "goal": "Enter The Torched Courts",
+      "hint": "Go south-east"
+    },
+    {
+      "id": "act-10-32",
+      "actNumber": 10,
+      "zone": "The Torched Courts",
+      "goal": "Enter The Desecrated Chambers",
+      "hint": "Loop around clockwise"
+    },
+    {
+      "id": "act-10-34",
+      "actNumber": 10,
+      "zone": "The Desecrated Chambers",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-10-35",
+      "actNumber": 10,
+      "zone": "The Desecrated Chambers",
+      "goal": "Sanctum of Innocence, kill Avarius, Reassembled, take The Staff of Purity",
+      "hint": "Go north-west counter-clockwise spiral"
+    },
+    {
+      "id": "act-10-37",
+      "actNumber": 10,
+      "zone": "The Desecrated Chambers",
+      "goal": "Return to town"
+    },
+    {
+      "id": "act-10-38",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Talk to Bannon"
+    },
+    {
+      "id": "act-10-39",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Hand in Death and Rebirth"
+    },
+    {
+      "id": "act-10-40",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Waypoint to The Ravaged Square"
+    },
+    {
+      "id": "act-10-41",
+      "actNumber": 10,
+      "zone": "The Ravaged Square",
+      "goal": "Talk to Innocence",
+      "hint": "Go north-east"
+    },
+    {
+      "id": "act-10-43",
+      "actNumber": 10,
+      "zone": "The Ravaged Square",
+      "goal": "Enter The Canals"
+    },
+    {
+      "id": "act-10-44",
+      "actNumber": 10,
+      "zone": "The Canals",
+      "goal": "Enter The Feeding Trough"
+    },
+    {
+      "id": "act-10-45",
+      "actNumber": 10,
+      "zone": "The Feeding Trough",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-10-46",
+      "actNumber": 10,
+      "zone": "The Feeding Trough",
+      "goal": "Talk to Sin"
+    },
+    {
+      "id": "act-10-47",
+      "actNumber": 10,
+      "zone": "The Feeding Trough",
+      "goal": "Altar of Hunger, kill Kitava, the Insatiable"
+    },
+    {
+      "id": "act-10-48",
+      "actNumber": 10,
+      "zone": "The Feeding Trough",
+      "goal": "Talk to Sin Enter Oriath Docks"
+    },
+    {
+      "id": "act-10-49",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Talk to Lilly Roth, Set Sail from Oriath"
+    },
+    {
+      "id": "act-10-50",
+      "actNumber": 10,
+      "zone": "Oriath Docks",
+      "goal": "Enter Karui Shores"
+    },
+    {
+      "id": "act-10-51",
+      "actNumber": 10,
+      "zone": "Karui Shores",
+      "goal": "Get the crafting recipe"
+    },
+    {
+      "id": "act-10-53",
+      "actNumber": 10,
+      "zone": "Karui Shores",
+      "goal": "Hand in An End to Hunger",
+      "reward": "Очки пассивных умений",
+      "hint": "Type /passives in chat to confirm that you have all 24 passives from quests"
+    }
+  ]
+}
