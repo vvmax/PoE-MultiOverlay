@@ -1,0 +1,37 @@
+name: Windows release
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Test and package
+        run: |
+          version="$(node -p 'require("./package.json").version')"
+          test "$GITHUB_REF_NAME" = "v$version"
+          go test ./...
+          node --test tests/*.test.mjs
+          curl --fail --location --retry 3 \
+            https://github.com/electron/electron/releases/download/v42.2.0/electron-v42.2.0-win32-x64.zip \
+            --output "$RUNNER_TEMP/electron.zip"
+          python3 package-windows.py "$RUNNER_TEMP/electron.zip" "release/PoE-MultiOverlay-$version-Windows-x64.zip"
+      - name: Publish Windows archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" release/*.zip --verify-tag \
+            --title "PoE-MultiOverlay ${GITHUB_REF_NAME#v}" --generate-notes
